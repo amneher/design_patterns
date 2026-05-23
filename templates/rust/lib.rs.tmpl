@@ -1,0 +1,20 @@
+pub struct {{CLASS_NAME}}Example;
+
+impl {{CLASS_NAME}}Example {
+    pub fn describe(&self) -> String {
+        "{{PATTERN_SNAKE}} ({{CATEGORY}}) in Rust".to_string()
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{{CLASS_NAME}}Example;
+
+    #[test]
+    fn describe_contains_pattern_and_language() {
+        let example = {{CLASS_NAME}}Example;
+        let value = example.describe();
+        assert!(value.contains("{{PATTERN_SNAKE}}"));
+        assert!(value.contains("Rust"));
+    }
+}
